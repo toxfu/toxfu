@@ -6,27 +6,27 @@
 <rect width="459" height="299" rx="8" fill="url(#bg)" stroke="white"/>
 <text x="24" y="37" fill="white" font-size="19" font-weight="bold" font-family="Arial">Most Used Languages</text>
 <text x="24" y="65" fill="white" font-size="13" font-family="Arial">Python</text>
-<text x="432" y="65" text-anchor="end" fill="white" font-size="13" font-family="Arial">39.9%</text>
+<text x="432" y="65" text-anchor="end" fill="white" font-size="13" font-family="Arial">41.2%</text>
 <rect x="24" y="72" width="300" height="7" rx="3" fill="#FFFFFF" opacity=".25"/>
-<rect x="24" y="72" width="119.77" height="7" rx="3" fill="#3572A5"/>
+<rect x="24" y="72" width="123.52" height="7" rx="3" fill="#3572A5"/>
 <text x="24" y="102" fill="white" font-size="13" font-family="Arial">HTML</text>
-<text x="432" y="102" text-anchor="end" fill="white" font-size="13" font-family="Arial">39.6%</text>
+<text x="432" y="102" text-anchor="end" fill="white" font-size="13" font-family="Arial">38.6%</text>
 <rect x="24" y="109" width="300" height="7" rx="3" fill="#FFFFFF" opacity=".25"/>
-<rect x="24" y="109" width="118.86" height="7" rx="3" fill="#E34C26"/>
+<rect x="24" y="109" width="115.79" height="7" rx="3" fill="#E34C26"/>
 <text x="24" y="139" fill="white" font-size="13" font-family="Arial">Rust</text>
-<text x="432" y="139" text-anchor="end" fill="white" font-size="13" font-family="Arial">12.4%</text>
+<text x="432" y="139" text-anchor="end" fill="white" font-size="13" font-family="Arial">12.1%</text>
 <rect x="24" y="146" width="300" height="7" rx="3" fill="#FFFFFF" opacity=".25"/>
-<rect x="24" y="146" width="37.27" height="7" rx="3" fill="#DEA584"/>
+<rect x="24" y="146" width="36.31" height="7" rx="3" fill="#DEA584"/>
 <text x="24" y="176" fill="white" font-size="13" font-family="Arial">QML</text>
-<text x="432" y="176" text-anchor="end" fill="white" font-size="13" font-family="Arial">5.1%</text>
+<text x="432" y="176" text-anchor="end" fill="white" font-size="13" font-family="Arial">5.2%</text>
 <rect x="24" y="183" width="300" height="7" rx="3" fill="#FFFFFF" opacity=".25"/>
-<rect x="24" y="183" width="15.21" height="7" rx="3" fill="#8B9DC3"/>
+<rect x="24" y="183" width="15.73" height="7" rx="3" fill="#8B9DC3"/>
 <text x="24" y="213" fill="white" font-size="13" font-family="Arial">TypeScript</text>
-<text x="432" y="213" text-anchor="end" fill="white" font-size="13" font-family="Arial">1.0%</text>
+<text x="432" y="213" text-anchor="end" fill="white" font-size="13" font-family="Arial">0.9%</text>
 <rect x="24" y="220" width="300" height="7" rx="3" fill="#FFFFFF" opacity=".25"/>
-<rect x="24" y="220" width="2.89" height="7" rx="3" fill="#3178C6"/>
+<rect x="24" y="220" width="2.81" height="7" rx="3" fill="#3178C6"/>
 <text x="24" y="250" fill="white" font-size="13" font-family="Arial">JavaScript</text>
 <text x="432" y="250" text-anchor="end" fill="white" font-size="13" font-family="Arial">0.7%</text>
 <rect x="24" y="257" width="300" height="7" rx="3" fill="#FFFFFF" opacity=".25"/>
-<rect x="24" y="257" width="2.06" height="7" rx="3" fill="#F1E05A"/>
+<rect x="24" y="257" width="2.00" height="7" rx="3" fill="#F1E05A"/>
 </svg>
