@@ -8,11 +8,11 @@
 <text x="24" y="65" fill="white" font-size="13" font-family="Arial">Python</text>
 <text x="432" y="65" text-anchor="end" fill="white" font-size="13" font-family="Arial">41.3%</text>
 <rect x="24" y="72" width="300" height="7" rx="3" fill="#FFFFFF" opacity=".25"/>
-<rect x="24" y="72" width="123.76" height="7" rx="3" fill="#3572A5"/>
+<rect x="24" y="72" width="123.78" height="7" rx="3" fill="#3572A5"/>
 <text x="24" y="102" fill="white" font-size="13" font-family="Arial">HTML</text>
 <text x="432" y="102" text-anchor="end" fill="white" font-size="13" font-family="Arial">38.5%</text>
 <rect x="24" y="109" width="300" height="7" rx="3" fill="#FFFFFF" opacity=".25"/>
-<rect x="24" y="109" width="115.46" height="7" rx="3" fill="#E34C26"/>
+<rect x="24" y="109" width="115.45" height="7" rx="3" fill="#E34C26"/>
 <text x="24" y="139" fill="white" font-size="13" font-family="Arial">Rust</text>
 <text x="432" y="139" text-anchor="end" fill="white" font-size="13" font-family="Arial">12.1%</text>
 <rect x="24" y="146" width="300" height="7" rx="3" fill="#FFFFFF" opacity=".25"/>
